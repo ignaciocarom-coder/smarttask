@@ -1,0 +1,73 @@
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opcion: 1
+Nombre de la tarea: Revisar stock de repuestos en bodega Emat
+Tipo de tarea:
+1. Normal
+2. Urgente
+Seleccione el tipo: 1
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opcion: 1
+Nombre de la tarea: Reponer inventario critico linea produccion Emat
+Tipo de tarea:
+1. Normal
+2. Urgente
+Seleccione el tipo: 2
+Dias limite: 2
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opcion: 2
+TAREAS ACTIVAS
+[NORMAL] ID: 1 | Nombre: Revisar stock de repuestos en bodega Emat | Completado: false
+[URGENTE] ID: 2 | Nombre: Reponer inventario critico linea produccion Emat | Completado: false | Dias limite: 2
+TAREAS COMPLETADAS
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opcion: 3
+Ingrese el ID de la tarea: 1
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opcion: 2
+TAREAS ACTIVAS
+[URGENTE] ID: 2 | Nombre: Reponer inventario critico linea produccion Emat | Completado: false | Dias limite: 2
+TAREAS COMPLETADAS
+[NORMAL] ID: 1 | Nombre: Revisar stock de repuestos en bodega Emat | Completado: true
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opcion: 4
+Ingrese el ID de la tarea: 2
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opcion: 2
+TAREAS ACTIVAS
+TAREAS COMPLETADAS
+[NORMAL] ID: 1 | Nombre: Revisar stock de repuestos en bodega Emat | Completado: true
+1. Agregar tarea
+2. Listar tareas
+3. Marcar tarea como completada
+4. Eliminar tarea
+5. Salir
+Seleccione una opcion: 5
+Programa finalizado.

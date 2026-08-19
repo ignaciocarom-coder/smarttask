@@ -1,0 +1,15 @@
+JUnit Jupiter 5.10.0
+
+Ejecutando pruebas de com.smarttask.service.GestorTareasTest
+
+testAgregarTarea() - EXITOSO
+testListarTareas() - EXITOSO
+testMarcarComoCompletada() - EXITOSO
+
+Resumen de ejecucion:
+Pruebas ejecutadas: 3
+Pruebas exitosas: 3
+Pruebas fallidas: 0
+Tiempo total: 0.148 s
+
+BUILD SUCCESS
