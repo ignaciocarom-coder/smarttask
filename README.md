@@ -32,4 +32,4 @@ El programa mostrara un menu interactivo que permanecera activo hasta selecciona
 - `com.smarttask.service.GestorTareas`: implementa Accionable, administra la lista de tareas y la asignacion automatica de IDs.
 
 ## Enlace al repositorio
-https://github.com/ignaciocaro/smarttask
+https://github.com/ignaciocarom-coder/smarttask.git
